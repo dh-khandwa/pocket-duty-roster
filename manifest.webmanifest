@@ -1,0 +1,16 @@
+{
+  "name": "Pocket Duty Roster",
+  "short_name": "Duty Roster",
+  "description": "Casualty Department duty roster – made by doctors, for doctors",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0a2f5c",
+  "theme_color": "#0a2f5c",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

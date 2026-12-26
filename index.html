@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Pocket Duty Roster</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0a2f5c">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Duty Roster">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="apple-touch-icon-180.png">
+<link rel="icon" type="image/png" href="favicon-32.png">
+<style>
+  html,body{margin:0;height:100%;background:#0a2f5c;font-family:system-ui,Arial,sans-serif}
+  iframe{border:0;width:100%;height:100%;display:block;background:#fff}
+  #msg{color:#fff;padding:40px 24px;text-align:center;line-height:1.5}
+</style>
+</head>
+<body>
+<div id="msg" hidden>Open <b>index.html</b> in a text editor and paste your web app link (it ends in <b>/exec</b>) in place of PASTE_YOUR_WEB_APP_URL_HERE.</div>
+<iframe id="app" title="Pocket Duty Roster" allow="clipboard-write; clipboard-read"></iframe>
+<script>
+  // >>> Paste your Apps Script web app link between the quotes (the one that ends in /exec) <<<
+  var EXEC_URL = 'https://script.google.com/macros/s/AKfycbwwTjaYuAuixzfSmw8qmwwJtlEkW9Sx-6aFGqcCaz9qRGFjwDnreQ4FPMIIEpp7MSQl/exec';
+  if (/^https:\/\/script\.google\.com\/.+\/exec/.test(EXEC_URL)) { document.getElementById('app').src = EXEC_URL; }
+  else { document.getElementById('app').hidden = true; document.getElementById('msg').hidden = false; }
+</script>
+</body>
+</html>
